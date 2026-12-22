@@ -1,0 +1,14 @@
+﻿using Day_17_HealthcareReporting.Models;
+
+namespace Day_17_HealthcareReporting.Services;
+
+public static class PatientExtensions
+{
+    extension(Patient patient)
+    {
+        public bool IsSenior => patient.Age >= 65;
+
+        public string GetPatientDescription() =>
+            $"{patient.Name} (Age: {patient.Age}, Department: {patient.Department})";
+    }
+}

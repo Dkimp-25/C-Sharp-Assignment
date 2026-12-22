@@ -1,0 +1,43 @@
+﻿using Day_17_HealthcareReporting.Models;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Day_17_HealthcareReporting.Services;
+
+public partial HealthcareReportService();
+public partial class HealthcareReportService
+{
+    private readonly List<Patient> _patients;
+
+    public void AddPatient(Patient patient)
+    {
+        _patients.Add(patient);
+    }
+
+    public void GenerateReport()
+    {
+        Console.WriteLine("\n===== HEALTHCARE REPORT =====");
+
+        Console.WriteLine($"Total Patients: {_patients.Count}");
+
+        if (_patients.Count == 0)
+        {
+            Console.WriteLine("No patient records available.");
+            return;
+        }
+
+        double averageAge = _patients.Average(p => p.Age);
+
+        Console.WriteLine($"Average Patient Age: {averageAge:F2}");
+
+        Console.WriteLine("\nPatient Details:");
+
+        foreach (var patient in _patients)
+        {
+            Console.WriteLine(
+                $"{patient.PatientId} | {patient.Name} | " +
+                $"{patient.Age} | {patient.Department}");
+        }
+    }
+}

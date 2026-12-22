@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Day 17 HealthcareReporting/1.0.0": {
+        "runtime": {
+          "Day 17 HealthcareReporting.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Day 17 HealthcareReporting/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

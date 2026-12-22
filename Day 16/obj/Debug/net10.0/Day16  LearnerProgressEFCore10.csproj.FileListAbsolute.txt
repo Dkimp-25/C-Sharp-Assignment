@@ -1,0 +1,5 @@
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 16 - LearnerProgressEFCore10\obj\Debug\net10.0\Day16  LearnerProgressEFCore10.csproj.AssemblyReference.cache
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 16 - LearnerProgressEFCore10\obj\Debug\net10.0\Day16  LearnerProgressEFCore10.GeneratedMSBuildEditorConfig.editorconfig
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 16 - LearnerProgressEFCore10\obj\Debug\net10.0\Day16  LearnerProgressEFCore10.AssemblyInfoInputs.cache
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 16 - LearnerProgressEFCore10\obj\Debug\net10.0\Day16  LearnerProgressEFCore10.AssemblyInfo.cs
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 16 - LearnerProgressEFCore10\obj\Debug\net10.0\Day16  LearnerProgressEFCore10.csproj.CoreCompileInputs.cache

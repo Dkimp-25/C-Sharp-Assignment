@@ -1,0 +1,21 @@
+## Task 4 – Identifying and Strengthening a Weak Assertion
+
+**AI-generated weak assertion:**
+
+`Assert.That(result, Is.Not.Null);`
+
+**Problem:**
+
+The assertion only checks whether a result exists. Since the return type is decimal, it does not meaningfully validate the discount calculation.
+
+**Strengthened assertion:**
+
+`Assert.That(result, Is.EqualTo(850m));`
+
+**Improvement:**
+
+The strengthened assertion verifies the exact expected final price when a 10% coupon discount and a 5% loyalty discount are applied to ₹1,000.
+
+**Conclusion:**
+
+Assertions must validate actual business requirements rather than merely checking that a method returns a value.

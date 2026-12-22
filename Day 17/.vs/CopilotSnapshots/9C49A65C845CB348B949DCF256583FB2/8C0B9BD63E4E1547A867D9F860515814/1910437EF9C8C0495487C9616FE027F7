@@ -1,0 +1,157 @@
+﻿
+using System.Globalization;
+using Day_17_HealthcareReporting.Models;
+using Day_17_HealthcareReporting.Services;
+
+#region Task 1 - Refactored healthcare reporting module
+// Keep Program.cs as the main entry point and demonstrate the C# 14 reporting features.
+Console.WriteLine("HEALTHCARE REPORTING SYSTEM");
+
+HealthcareReportService reportService = new();
+
+// Collection expression: the List<Patient> target type supplies the collection context.
+List<Patient> patients =
+[
+    new Patient
+    {
+        PatientId = 101,
+        Name = "Laksh",
+        Age = 65,
+        Department = "Cardiology"
+    },
+    new Patient
+    {
+        PatientId = 102,
+        Name = "Rocky",
+        Age = 35,
+        Department = "Neurology"
+    },
+    new Patient
+    {
+        PatientId = 103,
+        Name = "Jack",
+        Age = 72,
+        Department = "Orthopedics"
+    }
+];
+
+// Store each sample record and print the existing healthcare report.
+foreach (Patient patient in patients)
+{
+    reportService.AddPatient(patient);
+}
+
+reportService.GenerateReport();
+
+// Extension members keep senior status and display formatting outside the Patient model.
+Console.WriteLine("\nSenior Patient Details:");
+foreach (Patient patient in patients.Where(patient => patient.IsSenior))
+{
+    Console.WriteLine(patient.GetPatientDescription());
+}
+#endregion
+
+#region Task 2 - File-based CSV summary demonstration
+// Use an optional CSV argument or the included sample file; this makes the summary visible on every normal run.
+string csvPath = args.Length > 0
+    ? args[0]
+    : Path.Combine(Environment.CurrentDirectory, "FileBasedReport", "patients.csv");
+
+Console.WriteLine("\n===== CSV FILE SUMMARY =====");
+Console.WriteLine($"Input file: {Path.GetFullPath(csvPath)}");
+
+string[] csvLines;
+try
+{
+    csvLines = File.ReadAllLines(csvPath);
+}
+catch (IOException exception)
+{
+    Console.Error.WriteLine($"Could not read the CSV file: {exception.Message}");
+    return 1;
+}
+catch (UnauthorizedAccessException exception)
+{
+    Console.Error.WriteLine($"Access denied for the CSV file: {exception.Message}");
+    return 1;
+}
+
+string[] csvHeader = ["PatientId", "Name", "Age", "Department"];
+if (csvLines.Length == 0 || !csvLines[0].Split(',').Select(value => value.Trim()).SequenceEqual(csvHeader))
+{
+    Console.Error.WriteLine("CSV header must be: PatientId,Name,Age,Department");
+    return 1;
+}
+
+List<int> csvAges = [];
+Dictionary<string, int> departmentCounts = new(StringComparer.OrdinalIgnoreCase);
+for (int lineIndex = 1; lineIndex < csvLines.Length; lineIndex++)
+{
+    if (string.IsNullOrWhiteSpace(csvLines[lineIndex]))
+    {
+        continue;
+    }
+
+    string[] columns = csvLines[lineIndex].Split(',').Select(value => value.Trim()).ToArray();
+    if (columns.Length != 4 ||
+        !int.TryParse(columns[0], NumberStyles.None, CultureInfo.InvariantCulture, out int patientId) || patientId <= 0 ||
+        string.IsNullOrWhiteSpace(columns[1]) ||
+        !int.TryParse(columns[2], NumberStyles.None, CultureInfo.InvariantCulture, out int age) || age is < 0 or > 120 ||
+        string.IsNullOrWhiteSpace(columns[3]))
+    {
+        Console.Error.WriteLine($"Invalid patient record on CSV line {lineIndex + 1}.");
+        return 1;
+    }
+
+    csvAges.Add(age);
+    departmentCounts[columns[3]] = departmentCounts.GetValueOrDefault(columns[3]) + 1;
+}
+
+Console.WriteLine($"Patient records: {csvAges.Count}");
+if (csvAges.Count > 0)
+{
+    Console.WriteLine($"Average age: {csvAges.Average():F2}");
+}
+
+Console.WriteLine("Patients by department:");
+foreach ((string department, int count) in departmentCounts.OrderBy(entry => entry.Key, StringComparer.OrdinalIgnoreCase))
+{
+    Console.WriteLine($"  {department}: {count}");
+}
+
+// Document the simple parser's limits: it loads the whole file and does not handle quoted commas or multiline fields.
+Console.WriteLine("CSV limitations: fixed four-column header/order; no quoted commas or multiline fields; entire file loaded in memory.");
+Console.WriteLine("Standalone file-based command:");
+Console.WriteLine("  dotnet run --file .\\FileBasedReport\\healthcare-summary.cs -- .\\FileBasedReport\\patients.csv");
+#endregion
+
+#region Task 3 - Convert the file-based app into a project
+// The standalone source is also converted into ConvertedCsvReport; these commands reproduce and run that project.
+Console.WriteLine("\n===== FILE-BASED PROJECT CONVERSION =====");
+Console.WriteLine("  dotnet project convert .\\FileBasedReport\\healthcare-summary.cs --output .\\ConvertedCsvReport");
+Console.WriteLine("  dotnet run --project .\\ConvertedCsvReport\\healthcare-summary.csproj -- .\\FileBasedReport\\patients.csv");
+#endregion
+
+#region Task 4 - Review of an AI-generated refactoring suggestion
+// Record an explicit decision for each illustrative suggestion because no separate AI suggestion was supplied.
+Console.WriteLine("\n===== AI REFACTORING REVIEW =====");
+Console.WriteLine("ACCEPT: Use collection expressions for target-typed patient lists; concise and behavior-preserving.");
+Console.WriteLine("REJECT: Remove Name/Age validation; it would allow invalid patient records.");
+Console.WriteLine("ACCEPT: Move senior-status/description helpers to extension members; keeps presentation logic outside Patient.");
+Console.WriteLine("REJECT for this assessment: Merge partial constructor; a normal constructor is simpler, but would omit the requested feature demonstration.");
+#endregion
+
+#region Task 5 - Feature adoption table and intentional non-adoption
+// Print the adoption decisions and short justifications so the assessment is visible in the main program output.
+Console.WriteLine("\n===== FEATURE ADOPTION TABLE =====");
+Console.WriteLine("Feature | Decision | Location and reason");
+Console.WriteLine("field keyword | Adopted | Patient properties validate/normalize values without declared backing fields.");
+Console.WriteLine("Extension members | Adopted | Patient reporting helpers stay outside the model and read naturally at call sites.");
+Console.WriteLine("Collection expressions | Adopted | Target-typed sample and service collections are concise and readable.");
+Console.WriteLine("Partial constructor | Adopted | Demonstrates C# 14 while separating service initialization.");
+Console.WriteLine("Partial events | Not adopted | The reporting module has no event requirement; adding one would add unused complexity.");
+Console.WriteLine("Full CSV parser | Not adopted | This assessment sample uses a deliberately limited, dependency-free CSV format.");
+#endregion
+
+// Return success after all assessment sections have completed.
+return 0;

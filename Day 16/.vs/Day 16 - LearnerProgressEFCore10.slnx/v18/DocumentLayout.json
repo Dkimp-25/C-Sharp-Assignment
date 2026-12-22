@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Phase -2\\C# Digital Foundation Scope\\MatchArena\\C#\\Day 16 - LearnerProgressEFCore10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A068FAF-A582-4C3C-8249-47F767247710}|Day 16 - LearnerProgressEFCore10.csproj|f:\\phase -2\\c# digital foundation scope\\matcharena\\c#\\day 16 - learnerprogressefcore10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A068FAF-A582-4C3C-8249-47F767247710}|Day 16 - LearnerProgressEFCore10.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A068FAF-A582-4C3C-8249-47F767247710}|Day 16 - LearnerProgressEFCore10.csproj|f:\\phase -2\\c# digital foundation scope\\matcharena\\c#\\day 16 - learnerprogressefcore10\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A068FAF-A582-4C3C-8249-47F767247710}|Day 16 - LearnerProgressEFCore10.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A068FAF-A582-4C3C-8249-47F767247710}|Day 16 - LearnerProgressEFCore10.csproj|f:\\phase -2\\c# digital foundation scope\\matcharena\\c#\\day 16 - learnerprogressefcore10\\entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A068FAF-A582-4C3C-8249-47F767247710}|Day 16 - LearnerProgressEFCore10.csproj|solutionrelative:entities\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A068FAF-A582-4C3C-8249-47F767247710}|Day 16 - LearnerProgressEFCore10.csproj|f:\\phase -2\\c# digital foundation scope\\matcharena\\c#\\day 16 - learnerprogressefcore10\\entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A068FAF-A582-4C3C-8249-47F767247710}|Day 16 - LearnerProgressEFCore10.csproj|solutionrelative:entities\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A068FAF-A582-4C3C-8249-47F767247710}|Day 16 - LearnerProgressEFCore10.csproj|f:\\phase -2\\c# digital foundation scope\\matcharena\\c#\\day 16 - learnerprogressefcore10\\entities\\learner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A068FAF-A582-4C3C-8249-47F767247710}|Day 16 - LearnerProgressEFCore10.csproj|solutionrelative:entities\\learner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "F:\\Phase -2\\C# Digital Foundation Scope\\MatchArena\\C#\\Day 16 - LearnerProgressEFCore10\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "F:\\Phase -2\\C# Digital Foundation Scope\\MatchArena\\C#\\Day 16 - LearnerProgressEFCore10\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAmwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:19:46.73Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "F:\\Phase -2\\C# Digital Foundation Scope\\MatchArena\\C#\\Day 16 - LearnerProgressEFCore10\\Entities\\Enrollment.cs",
+              "RelativeDocumentMoniker": "Entities\\Enrollment.cs",
+              "ToolTip": "F:\\Phase -2\\C# Digital Foundation Scope\\MatchArena\\C#\\Day 16 - LearnerProgressEFCore10\\Entities\\Enrollment.cs",
+              "RelativeToolTip": "Entities\\Enrollment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:19:26.699Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Course.cs",
+              "DocumentMoniker": "F:\\Phase -2\\C# Digital Foundation Scope\\MatchArena\\C#\\Day 16 - LearnerProgressEFCore10\\Entities\\Course.cs",
+              "RelativeDocumentMoniker": "Entities\\Course.cs",
+              "ToolTip": "F:\\Phase -2\\C# Digital Foundation Scope\\MatchArena\\C#\\Day 16 - LearnerProgressEFCore10\\Entities\\Course.cs",
+              "RelativeToolTip": "Entities\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:19:19.857Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Learner.cs",
+              "DocumentMoniker": "F:\\Phase -2\\C# Digital Foundation Scope\\MatchArena\\C#\\Day 16 - LearnerProgressEFCore10\\Entities\\Learner.cs",
+              "RelativeDocumentMoniker": "Entities\\Learner.cs",
+              "ToolTip": "F:\\Phase -2\\C# Digital Foundation Scope\\MatchArena\\C#\\Day 16 - LearnerProgressEFCore10\\Entities\\Learner.cs",
+              "RelativeToolTip": "Entities\\Learner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:18:43.415Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Phase -2\\C# Digital Foundation Scope\\MatchArena\\C#\\Day 16 - LearnerProgressEFCore10\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "F:\\Phase -2\\C# Digital Foundation Scope\\MatchArena\\C#\\Day 16 - LearnerProgressEFCore10\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwBYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T10:17:50.683Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

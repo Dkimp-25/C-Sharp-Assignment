@@ -1,0 +1,22 @@
+## AI-Generated Edge Case Review
+
+**AI Tool Used:** ChatGPT
+
+AI was used to identify additional edge cases for the Discount Management application.
+
+**Accepted scenarios:**
+1. Zero coupon and loyalty discounts.
+2. Combined discount exactly equal to the 20% cap.
+3. Combined discount exceeding the cap.
+4. Product price equal to zero.
+
+These scenarios validate boundary conditions and ensure the discount calculation follows the defined business rules.
+
+**Deferred scenarios:**
+1. Negative product price.
+2. Negative discount percentage.
+3. Individual discount exceeding 100%.
+
+These cases require clarification of the application's input-validation requirements before expected behaviour can be defined.
+
+**Conclusion:** AI suggestions were reviewed rather than accepted blindly. Valid scenarios were converted into NUnit tests, while ambiguous scenarios were deferred.

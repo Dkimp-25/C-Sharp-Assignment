@@ -1,0 +1,25 @@
+# Task 5 – Testing Strategy Note
+
+## Manual Testing vs Automated Testing
+
+Manual testing involves executing test cases manually to verify application behaviour. It is useful for exploratory testing, usability testing and identifying unexpected issues.
+
+Automated testing uses tools and scripts to execute test cases automatically. NUnit is used in this project to validate discount calculations and detect defects. Automated testing is especially useful for regression testing and repeated validation.
+
+## Performance Testing
+
+Performance testing evaluates the application's speed, stability and responsiveness under different workloads.
+
+In the Discount Management application, performance testing can be performed by processing thousands of discount calculations and measuring execution time and resource consumption.
+
+## Integration Testing
+
+Integration testing verifies whether multiple application components work correctly together.
+
+In this project, integration testing can validate the interaction between coupon validation, loyalty reward processing, DiscountService and order management.
+
+## Conclusion
+
+Manual testing helps identify usability and exploratory issues, while automated testing provides repeatable and reliable validation. Performance testing checks application efficiency, and integration testing ensures that connected components work together correctly.
+
+Combining these testing approaches improves application quality and reliability.

@@ -1,0 +1,48 @@
+﻿
+using Day_17_HealthcareReporting.Models;
+using Day_17_HealthcareReporting.Services;
+
+Console.WriteLine("HEALTHCARE REPORTING SYSTEM");
+
+HealthcareReportService reportService = new();
+
+List<Patient> patients =
+[
+    new Patient
+    {
+        PatientId = 101,
+        Name = "Laksh",
+        Age = 65,
+        Department = "Cardiology"
+    },
+
+    new Patient
+    {
+        PatientId = 102,
+        Name = "Rocky",
+        Age = 35,
+        Department = "Neurology"
+    },
+
+    new Patient
+    {
+        PatientId = 103,
+        Name = "Jack",
+        Age = 72,
+        Department = "Orthopedics"
+    }
+];
+
+foreach (var patient in patients)
+{
+    reportService.AddPatient(patient);
+}
+
+reportService.GenerateReport();
+
+Console.WriteLine("\nSenior Patient Details:");
+
+foreach (var patient in patients.Where(p => p.IsSenior))
+{
+    Console.WriteLine(patient.GetPatientDescription());
+}

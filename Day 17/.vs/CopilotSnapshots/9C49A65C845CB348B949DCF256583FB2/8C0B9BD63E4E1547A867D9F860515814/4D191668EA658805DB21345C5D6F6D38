@@ -1,0 +1,57 @@
+﻿
+using System;
+
+string filePath = "patients.csv";
+
+if (!File.Exists(filePath))
+{
+    Console.WriteLine("CSV file not found!");
+    return;
+}
+
+var lines = File.ReadAllLines(filePath);
+
+var patients = lines
+    .Skip(1)
+    .Where(line => !string.IsNullOrWhiteSpace(line))
+    .Select(line => line.Split(','))
+    .Select(data => new
+    {
+        PatientId = int.Parse(data[0]),
+        Name = data[1],
+        Age = int.Parse(data[2]),
+        Department = data[3]
+    })
+    .ToList();
+
+Console.WriteLine("HEALTHCARE CSV REPORT");
+Console.WriteLine("=====================");
+
+Console.WriteLine($"Total Patients: {patients.Count}");
+
+if (patients.Count > 0)
+{
+    double averageAge = patients.Average(p => p.Age);
+
+    Console.WriteLine($"Average Age: {averageAge:F2}");
+
+    Console.WriteLine("\nDepartment-wise Patient Count:");
+
+    foreach (var department in patients.GroupBy(p => p.Department))
+    {
+        Console.WriteLine(
+            $"{department.Key}: {department.Count()}");
+    }
+
+    Console.WriteLine("\nSenior Patients (Age >= 60):");
+
+    foreach (var patient in patients.Where(p => p.Age >= 60))
+    {
+        Console.WriteLine(
+            $"{patient.Name} - Age: {patient.Age}");
+    }
+}
+else
+{
+    Console.WriteLine("No patient records available.");
+}

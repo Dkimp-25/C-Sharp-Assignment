@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "healthcare-summary/1.0.0": {
+        "runtime": {
+          "healthcare-summary.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "healthcare-summary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

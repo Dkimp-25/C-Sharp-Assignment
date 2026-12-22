@@ -1,0 +1,14 @@
+﻿
+using Day_17_HealthcareReporting.Models;
+
+namespace HealthcareReporting.Services;
+
+public partial class HealthcareReportService
+{
+    // C# 14 partial constructor implementation
+    public partial HealthcareReportService()
+    {
+        _patients = [];
+        Console.WriteLine("Healthcare Reporting Service Initialized.");
+    }
+}

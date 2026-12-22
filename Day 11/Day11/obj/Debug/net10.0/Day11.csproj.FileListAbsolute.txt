@@ -1,0 +1,16 @@
+D:\Hexaware Training\Assignments\Day11\Day11\bin\Debug\net10.0\Day11.exe
+D:\Hexaware Training\Assignments\Day11\Day11\bin\Debug\net10.0\Day11.deps.json
+D:\Hexaware Training\Assignments\Day11\Day11\bin\Debug\net10.0\Day11.runtimeconfig.json
+D:\Hexaware Training\Assignments\Day11\Day11\bin\Debug\net10.0\Day11.runtimeconfig.dev.json
+D:\Hexaware Training\Assignments\Day11\Day11\bin\Debug\net10.0\Day11.dll
+D:\Hexaware Training\Assignments\Day11\Day11\bin\Debug\net10.0\Day11.pdb
+D:\Hexaware Training\Assignments\Day11\Day11\obj\Debug\net10.0\Day11.GeneratedMSBuildEditorConfig.editorconfig
+D:\Hexaware Training\Assignments\Day11\Day11\obj\Debug\net10.0\Day11.AssemblyInfoInputs.cache
+D:\Hexaware Training\Assignments\Day11\Day11\obj\Debug\net10.0\Day11.AssemblyInfo.cs
+D:\Hexaware Training\Assignments\Day11\Day11\obj\Debug\net10.0\Day11.csproj.CoreCompileInputs.cache
+D:\Hexaware Training\Assignments\Day11\Day11\obj\Debug\net10.0\Day11.dll
+D:\Hexaware Training\Assignments\Day11\Day11\obj\Debug\net10.0\refint\Day11.dll
+D:\Hexaware Training\Assignments\Day11\Day11\obj\Debug\net10.0\Day11.pdb
+D:\Hexaware Training\Assignments\Day11\Day11\obj\Debug\net10.0\Day11.genruntimeconfig.cache
+D:\Hexaware Training\Assignments\Day11\Day11\obj\Debug\net10.0\ref\Day11.dll
+D:\Hexaware Training\Assignments\Day11\Day11\obj\Debug\net10.0\Day11.csproj.Up2Date

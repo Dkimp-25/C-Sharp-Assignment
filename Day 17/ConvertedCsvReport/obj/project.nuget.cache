@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "h/HLqr6P2iU=",
+  "success": true,
+  "projectFilePath": "D:\\Hexaware Training\\Assignments\\Day 17\\ConvertedCsvReport\\healthcare-summary.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dines\\.nuget\\packages\\microsoft.dotnet.ilcompiler\\10.0.15\\microsoft.dotnet.ilcompiler.10.0.15.nupkg.sha512",
+    "C:\\Users\\dines\\.nuget\\packages\\microsoft.net.illink.tasks\\10.0.15\\microsoft.net.illink.tasks.10.0.15.nupkg.sha512",
+    "C:\\Users\\dines\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\10.0.15\\runtime.win-x64.microsoft.dotnet.ilcompiler.10.0.15.nupkg.sha512",
+    "C:\\Users\\dines\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\10.0.15\\microsoft.netcore.app.runtime.win-x64.10.0.15.nupkg.sha512",
+    "C:\\Users\\dines\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\10.0.15\\microsoft.windowsdesktop.app.runtime.win-x64.10.0.15.nupkg.sha512",
+    "C:\\Users\\dines\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\10.0.15\\microsoft.aspnetcore.app.runtime.win-x64.10.0.15.nupkg.sha512",
+    "C:\\Users\\dines\\.nuget\\packages\\microsoft.netcore.app.runtime.nativeaot.win-x64\\10.0.15\\microsoft.netcore.app.runtime.nativeaot.win-x64.10.0.15.nupkg.sha512",
+    "C:\\Users\\dines\\.nuget\\packages\\runtime.win-x64.microsoft.dotnet.ilcompiler\\10.0.15\\runtime.win-x64.microsoft.dotnet.ilcompiler.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}

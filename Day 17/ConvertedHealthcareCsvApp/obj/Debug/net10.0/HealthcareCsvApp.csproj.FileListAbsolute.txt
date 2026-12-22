@@ -1,0 +1,16 @@
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\bin\Debug\net10.0\HealthcareCsvApp.exe
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\bin\Debug\net10.0\HealthcareCsvApp.deps.json
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\bin\Debug\net10.0\HealthcareCsvApp.runtimeconfig.json
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\bin\Debug\net10.0\HealthcareCsvApp.runtimeconfig.dev.json
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\bin\Debug\net10.0\HealthcareCsvApp.dll
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\bin\Debug\net10.0\HealthcareCsvApp.pdb
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\obj\Debug\net10.0\HealthcareCsvApp.GeneratedMSBuildEditorConfig.editorconfig
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\obj\Debug\net10.0\HealthcareCsvApp.AssemblyInfoInputs.cache
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\obj\Debug\net10.0\HealthcareCsvApp.AssemblyInfo.cs
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\obj\Debug\net10.0\HealthcareCsvApp.csproj.CoreCompileInputs.cache
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\obj\Debug\net10.0\HealthcareCsvApp.dll
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\obj\Debug\net10.0\refint\HealthcareCsvApp.dll
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\obj\Debug\net10.0\HealthcareCsvApp.pdb
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\obj\Debug\net10.0\HealthcareCsvApp.genruntimeconfig.cache
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\obj\Debug\net10.0\ref\HealthcareCsvApp.dll
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\ConvertedHealthcareCsvApp\obj\Debug\net10.0\Healthca.F463B630.Up2Date

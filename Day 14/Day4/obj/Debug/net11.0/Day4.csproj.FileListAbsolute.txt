@@ -1,0 +1,56 @@
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\Day4.exe
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\Day4.deps.json
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\Day4.runtimeconfig.json
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\Day4.runtimeconfig.dev.json
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\Day4.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\Day4.pdb
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\ClosedXML.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\ClosedXML.Parser.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\DocumentFormat.OpenXml.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\ExcelNumberFormat.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\Microsoft.Extensions.Logging.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\RBush.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\SixLabors.Fonts.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\System.IO.Packaging.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\obj\Debug\net11.0\Day4.csproj.AssemblyReference.cache
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\obj\Debug\net11.0\Day4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\obj\Debug\net11.0\Day4.AssemblyInfoInputs.cache
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\obj\Debug\net11.0\Day4.AssemblyInfo.cs
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\obj\Debug\net11.0\Day4.csproj.CoreCompileInputs.cache
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\obj\Debug\net11.0\Day4.csproj.Up2Date
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\obj\Debug\net11.0\Day4.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\obj\Debug\net11.0\refint\Day4.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\obj\Debug\net11.0\Day4.pdb
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\obj\Debug\net11.0\Day4.genruntimeconfig.cache
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\obj\Debug\net11.0\ref\Day4.dll
+C:\Users\madhe\OneDrive\Attachments\Desktop\C#\Day4\bin\Debug\net11.0\CsvHelper.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\Day4.exe
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\Day4.deps.json
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\Day4.runtimeconfig.json
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\Day4.runtimeconfig.dev.json
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\Day4.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\Day4.pdb
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\ClosedXML.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\ClosedXML.Parser.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\CsvHelper.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\DocumentFormat.OpenXml.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\DocumentFormat.OpenXml.Framework.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\ExcelNumberFormat.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\Microsoft.Extensions.Logging.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\RBush.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\SixLabors.Fonts.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\bin\Debug\net11.0\System.IO.Packaging.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\obj\Debug\net11.0\Day4.csproj.AssemblyReference.cache
+D:\Hexaware Training\Assignments\Day 14\Day4\obj\Debug\net11.0\Day4.GeneratedMSBuildEditorConfig.editorconfig
+D:\Hexaware Training\Assignments\Day 14\Day4\obj\Debug\net11.0\Day4.AssemblyInfoInputs.cache
+D:\Hexaware Training\Assignments\Day 14\Day4\obj\Debug\net11.0\Day4.AssemblyInfo.cs
+D:\Hexaware Training\Assignments\Day 14\Day4\obj\Debug\net11.0\Day4.csproj.CoreCompileInputs.cache
+D:\Hexaware Training\Assignments\Day 14\Day4\obj\Debug\net11.0\Day4.csproj.Up2Date
+D:\Hexaware Training\Assignments\Day 14\Day4\obj\Debug\net11.0\Day4.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\obj\Debug\net11.0\refint\Day4.dll
+D:\Hexaware Training\Assignments\Day 14\Day4\obj\Debug\net11.0\Day4.pdb
+D:\Hexaware Training\Assignments\Day 14\Day4\obj\Debug\net11.0\Day4.genruntimeconfig.cache
+D:\Hexaware Training\Assignments\Day 14\Day4\obj\Debug\net11.0\ref\Day4.dll

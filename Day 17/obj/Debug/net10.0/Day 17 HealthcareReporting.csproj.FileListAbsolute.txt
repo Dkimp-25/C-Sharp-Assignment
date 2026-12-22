@@ -1,0 +1,17 @@
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\obj\Debug\net10.0\Day 17 HealthcareReporting.GeneratedMSBuildEditorConfig.editorconfig
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\obj\Debug\net10.0\Day 17 HealthcareReporting.AssemblyInfoInputs.cache
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\obj\Debug\net10.0\Day 17 HealthcareReporting.AssemblyInfo.cs
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\obj\Debug\net10.0\Day 17 HealthcareReporting.csproj.CoreCompileInputs.cache
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\bin\Debug\net10.0\Day 17 HealthcareReporting.exe
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\bin\Debug\net10.0\Day 17 HealthcareReporting.deps.json
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\bin\Debug\net10.0\Day 17 HealthcareReporting.runtimeconfig.json
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\bin\Debug\net10.0\Day 17 HealthcareReporting.runtimeconfig.dev.json
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\bin\Debug\net10.0\Day 17 HealthcareReporting.dll
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\bin\Debug\net10.0\Day 17 HealthcareReporting.pdb
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\obj\Debug\net10.0\Day 17 HealthcareReporting.dll
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\obj\Debug\net10.0\refint\Day 17 HealthcareReporting.dll
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\obj\Debug\net10.0\Day 17 HealthcareReporting.pdb
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\obj\Debug\net10.0\Day 17 HealthcareReporting.genruntimeconfig.cache
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\obj\Debug\net10.0\ref\Day 17 HealthcareReporting.dll
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\obj\Debug\net10.0\Day 17 H.BEFEF216.Up2Date
+F:\Phase -2\C# Digital Foundation Scope\MatchArena\C#\Day 17 HealthcareReporting\bin\Debug\net10.0\FileBasedReport\patients.csv

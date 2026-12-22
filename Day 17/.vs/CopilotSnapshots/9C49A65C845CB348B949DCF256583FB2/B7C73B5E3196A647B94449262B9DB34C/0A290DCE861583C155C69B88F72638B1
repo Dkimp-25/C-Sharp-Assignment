@@ -1,0 +1,61 @@
+﻿# Set 3 - Healthcare Reporting Modernisation
+
+## Run and build the existing project
+
+From this directory in PowerShell:
+
+```powershell
+dotnet build ".\Day 17 HealthcareReporting.csproj"
+dotnet run --project ".\Day 17 HealthcareReporting.csproj"
+```
+
+The original Visual Studio launch profile expected `bin\Debug\net10.0\Day 17 HealthcareReporting.exe`, but the project did not compile: its partial constructor declaration was outside a class, and the partial files used different service namespaces. Fixing those compile errors restores the executable that the profile launches. The project already targets `net10.0` and uses C# 14.
+
+## File-based CSV summary
+
+The standalone sample reads `FileBasedReport\patients.csv` and prints the total record count, average age, and count per department. Run it from the project directory:
+
+```powershell
+dotnet run --file ".\FileBasedReport\healthcare-summary.cs" -- ".\FileBasedReport\patients.csv"
+```
+
+The example intentionally supports a small, simple CSV shape only: exactly the four named columns in the documented order, no commas or escaped quotes inside fields, and one record per line. It loads the whole file into memory, is not a full CSV/RFC 4180 parser, and is a demonstration rather than a production import pipeline. It validates required fields and age range and reports malformed rows with a line number.
+
+## Convert the file-based app to a project
+
+The .NET SDK includes `dotnet project convert`. Convert the app into a separate project directory, then run that generated project:
+
+```powershell
+dotnet project convert ".\FileBasedReport\healthcare-summary.cs" --output ".\ConvertedCsvReport"
+dotnet run --project ".\ConvertedCsvReport\healthcare-summary.csproj" -- ".\FileBasedReport\patients.csv"
+```
+
+The source file remains in `FileBasedReport` as the runnable file-based example. The main project excludes the file-based and converted app source directories from its compile glob so their top-level statements do not conflict with the reporting executable.
+
+## C# 14 features adopted
+
+| Feature | Where used | Why adopted |
+|---|---|---|
+| `field` keyword | `Models\Patient.cs` `Name` and `Age` properties | Keeps property validation and normalization concise without manually declaring backing fields. |
+| Extension members | `Services\PatientExtensions.cs` | Adds senior-status and description behavior to `Patient`, keeping presentation helpers out of the model while retaining natural instance-style calls. |
+| Collection expressions | `Program.cs` patient list and service initialization | Makes the target collection explicit and the sample data concise; target types provide the collection context. |
+| Partial constructors | `Services\HealthcareReportService.cs` declaration and `Services\HealthcareReportService.Initialization.cs` implementation | Separates service API/operations from initialization, and demonstrates the requested C# 14 feature. For this small service, an ordinary constructor would be simpler; the split is intentional for the exercise. |
+
+Partial events were not adopted: this module has no event contract or independent event implementation to separate, and adding one would add complexity without a reporting requirement. The CSV demonstration is also not wired into the main application's startup; it remains a separate utility.
+
+## Review of an AI-generated refactoring suggestion
+
+The following illustrative suggestion was reviewed because no separate AI suggestion was supplied:
+
+| Suggested change | Decision | Reason |
+|---|---|---|
+| Use a collection expression for the sample patient list. | Accept | The target type is clear and the expression is shorter without changing behavior. |
+| Remove `Name` and `Age` validation and use auto-properties. | Reject | This would permit blank names and out-of-range ages, weakening the model's existing invariants. |
+| Put patient description and senior-status helpers in C# 14 extension members. | Accept | The behavior stays outside `Patient` and remains available through instance-style calls. |
+| Merge the partial constructor into one ordinary constructor. | Reject for this exercise | A single constructor is simpler in production, but retaining the split demonstrates the requested partial-constructor feature and keeps initialization separate. |
+
+## Questions for review
+
+1. Should the CSV tool remain a standalone utility, or become a supported command in the main executable?
+2. Does the reporting workflow need full quoted-field CSV support before accepting external files?
+3. Should service initialization remain split across partial files after the modernization exercise, or be simplified to an ordinary constructor?

@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Day 17 HealthcareReporting": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "launchBrowser": false
+    }
+  }
+}

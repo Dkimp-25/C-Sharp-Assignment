@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <PublishAot>true</PublishAot>
+    <PackAsTool>true</PackAsTool>
+    <UserSecretsId>HealthcareCsvApp-04aa4a815a1bf99eb2365c834ad48df52b11b4121c21327dbf12f3812700df3e</UserSecretsId>
+  </PropertyGroup>
+
+</Project>
